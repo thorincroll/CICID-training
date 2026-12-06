@@ -1,5 +1,7 @@
 # CICD Training
 
+author - sporin
+
 A tiny task-list app used to practise a structured Git workflow:
 branches, pull requests, code review and continuous integration (CI).
 
