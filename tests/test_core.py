@@ -14,7 +14,7 @@ class AddTaskTests(unittest.TestCase):
 
 class FormatTests(unittest.TestCase):
     def test_empty(self):
-        self.assertEqual(format_tasks([]), "Nothing here.")
+        self.assertEqual(format_tasks([]), "No tasks.")
 
     def test_lists(self):
         out = format_tasks([{"title": "milk", "done": False}])
