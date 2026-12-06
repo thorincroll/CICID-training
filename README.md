@@ -1,4 +1,4 @@
-# CICD Training
+# CICD Training App
 
 author - sporin
 
