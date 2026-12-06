@@ -17,3 +17,11 @@ def format_tasks(tasks):
         f"{i}. [{'x' if t['done'] else ' '}] {t['title']}"
         for i, t in enumerate(tasks, start=1)
     )
+
+def mark_done(tasks, number):
+    """Return a new list with task `number` (1-based) marked done."""
+    if number < 1 or number > len(tasks):
+        raise ValueError("no such task")
+    updated = [dict(t) for t in tasks]
+    updated[number - 1]["done"] = True
+    return updated
